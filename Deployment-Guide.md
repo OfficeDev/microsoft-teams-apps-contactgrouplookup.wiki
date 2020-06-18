@@ -11,7 +11,7 @@ To begin, you will need:
     - Azure Storage Account
     - Azure Front Door
 
- - A copy of the Distribution Lists Lookup app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup) 
+ - A copy of the Contact Group Lookup app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup) 
  -  **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) first.
 
          
