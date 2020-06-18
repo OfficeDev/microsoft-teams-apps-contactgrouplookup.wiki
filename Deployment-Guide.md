@@ -26,18 +26,18 @@ Register an Azure AD application in your tenant's directory.
     - **Supported account types**: Select "Accounts in any organizational directory"
      - Leave the "Redirect URI" field blank for now.
  
-  [[/Images/NewRegistration.PNG| New registration]]
+  [[/Images/NewRegistration.png| New registration]]
 
 3.  Click on the "Register" button.
 
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID, Directory (tenant) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
   
-  [[/Images/RegistrationOverview.PNG|Registration Overview]]
+  [[/Images/RegistrationOverview.png|Registration Overview]]
 
 
 5.  On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select an expiry time. Click "Add".
   
-  [[/Images/ClientSecret.PNG|Client Secret]]
+  [[/Images/ClientSecret.png|Client Secret]]
 
 6. Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -204,7 +204,7 @@ NOTE: It might take 24 hours for this change to take place organization wide.
    - Name this package “`manifest.zip”`.
    -  Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
    
-	 [[/Images/ZipPackage.PNG|Zip Package]]
+	 [[/Images/ZipPackage.png|Zip Package]]
        
 # Step 6: Run the apps in Microsoft Teams
 
