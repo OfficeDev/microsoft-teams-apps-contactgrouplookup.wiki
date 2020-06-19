@@ -215,6 +215,6 @@ NOTE: It might take 24 hours for this change to take place organization wide.
    - Upload for tenant name (e.g:msteamspoc): Option will be displayed in case if you have permission. Otherwise login with admin account.
    
 3. Click on “Upload for tenant name (e.g:msteamspoc)” and browse the zipped package.
-4. Uploaded package will be shown under “Built for msteamspoc(tenant name)”. Click on “Distribution Lists Lookup” and click on “Add”. App will be shown.
+4. Uploaded package will be shown under “Built for msteamspoc(tenant name)”. Click on “Contact Group Lookup” and click on “Add”. App will be shown.
 
 
