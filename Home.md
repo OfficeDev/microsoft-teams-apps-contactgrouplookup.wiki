@@ -10,6 +10,11 @@ The app workflow is described below:
  - Pin any frequently contacted individual to the top of the list for easy access
  -  Track the presence status of each user within the contact group and initiate a chat with one or more people from within the app context 
 
+[[/Images/SearchContactGroups.png|Search contact groups]]
+[[/Images/FavoritesScreen.png|Favorited contact groups]]
+[[/Images/InitiateChat.png|Initiate Teams chat with group members]]
+
+
 - [Solution overview](Solution-Overview)
 	- [Data stores](Data-Stores)
 	- [Cost estimate](Cost-Estimates)
