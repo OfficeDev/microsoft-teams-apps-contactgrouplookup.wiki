@@ -1,17 +1,19 @@
 ## Contact Group Lookup App Template
 
-Multiple users exist within a contact group and currently it is difficult to get a list of the individuals who are part of the contact group, check if they are online and initiate a conversation with them, if necessary. 
+A Contact Group (sometimes referred to as a distribution list) is very useful for organizations to manage communication with a group of individuals. Examples of contact groups include members of an emergency response team at a hospital, employees who work in a particular building, or employees who share a common hobby.
+The Contact Group Lookup app makes it easier to interact with members of a contact group directly from Microsoft Teams. Using the app, you can quickly view and chat with members, see their status on Teams, and even start a group chat with multiple members of the Contact Group.
 
-Contact Group Lookup is an app template that lets you add frequently used contact groups as favorites and the ability to check the presence status of each person in the contact group. It provides an single entry point to see your favorite contact groups list, track the status of associated group members if required and the ability to pin frequently contacted people at the top of the list for easy access
+An example workflow in the app is described below:
+ - A user starts by opening the Contact Group Lookup app and adds their preferred contact groups to the app.
+ - They pin important contact groups to the top of the list by clicking the pin icon
+ - The user then clicks the name of the contact group of interest
+ -  The user sorts the list by status and starts a group chat with members who are online.
 
-The app workflow is described below:
- -  End - Users will search for one or more frequently used contact groups add them as favorites
- -  They can pin the important favorited contact groups to the top of the list
- - Pin any frequently contacted individual to the top of the list for easy access
- -  Track the presence status of each user within the contact group and initiate a chat with one or more people from within the app context 
-
+The following images show examples of the user interface of the app:
 [[/Images/SearchContactGroups.png|Search contact groups]]
+
 [[/Images/FavoritesScreen.png|Favorited contact groups]]
+
 [[/Images/InitiateChat.png|Initiate Teams chat with group members]]
 
 
