@@ -1,9 +1,7 @@
 
-# General template issues
+# Common app template issues
 
-**Generic possible issues**
-
-There are certain issues that can arise that are common to many of the app templates. Please check [here](https://github.com/OfficeDev/microsoft-teams-stickers-app/wiki/Troubleshooting) for reference to these.
+Certain issues can arise that are common to many of the app templates. Please check [here](https://github.com/OfficeDev/microsoft-teams-stickers-app/wiki/Troubleshooting) for reference to these.
 
 **Problems deploying to azure**
 
@@ -25,7 +23,7 @@ Errors: The resource operation completed with terminal provisioning state 'Faile
 
 #### Fix
 
-In case of such a scenario, user needs to navigate to deployment center section of failed/conflict resources through the azure portal and check the error logs to get the actual errors and fix it accordingly.
+In case of such a scenario, you need to navigate to the deployment center section of failed/conflict resources through the Azure portal and check the error logs to get the actual errors and fix them accordingly.
 
 Redeploy it after fixing the issue/conflict.
 
