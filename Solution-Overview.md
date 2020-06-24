@@ -1,5 +1,5 @@
 
-![SolutionOverview](/Wiki/Images/SolutionOverview.png)
+[[/Images/SolutionOverview.png|Architecture diagram]]
 
 The **Contact Group Lookup** app has the following main components:
 
