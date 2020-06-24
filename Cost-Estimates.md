@@ -14,7 +14,7 @@ The estimate below assumes:
 
 The recommended SKUs for a production environment are:
 
--   App Service: Standard (S1)
+-   App Service: Standard (S2)
   
 
 ## [](/wiki/costestimate#estimated-load)Estimated load
@@ -34,13 +34,13 @@ The recommended SKUs for a production environment are:
 
 Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 16 June 2020, for the West US 2 region.
 
-Use the [Azure Pricing Calculator](https://azure.com/e/9e371263e6e34f09b6331807d307d203) to model different service tiers and usage patterns.
+Use the [Azure Pricing Calculator](https://azure.com/e/a3772f15db6f4b70a8d9254e13340381) to model different service tiers and usage patterns.
 
 | Resource | Tier | Load | Price|
 |---|---|---|---|
 |Storage account (Table)|Standard_LRS|< 1GB data, 232500 operations|$0.045 + $0.0005 = $0.05|
-|App Service Plan|S1|744 hours|$74.40|
+|App Service Plan|S2|744 hours|$148.70|
 |App Service (Tab)|-||(charged to App Service Plan)|
 |Application Insights|-|< 5GB data|(free up to 5 GB)|
 |Front Door|-|1 rule, 744 hours|$22.54|
-|**Total**|||**$96.99**|
+|**Total**|||**$171.39**|
