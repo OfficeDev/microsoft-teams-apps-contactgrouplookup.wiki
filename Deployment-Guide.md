@@ -112,8 +112,8 @@ If the deployment fails, see this section of the Troubleshooting guide.
 
     -   **Type**: Web
     -   **Redirect URI**: Enter "%appDomain%/signin-simple-end" and “%appDomain%/signin-oidc”for in Redirect URL field e.g.
-   [https://contactgroup.azurewebsites.net/signin-simple-end](https://dllookupkaiser.azurefd.net/signin-simple-end),
-   [https://contactgroup.azurewebsites.net/signin-oidc](https://dllookupkaiser.azurefd.net/signin-oidc).
+ [https://contactgroup.azurefd.net/signin-simple-end](https://contactgroup.azurefd.net/signin-simple-end),
+ [https://contactgroup.azurefd.net/signin-oidc](https://contactgroup.azurefd.net/signin-oidc).
 
 5. Under "Implicit grant", check both “**Access tokens**” and "**ID tokens**".
 
