@@ -16,6 +16,8 @@ The following images show examples of the user interface of the app:
 
 [[/Images/InitiateChat.png|Initiate Teams chat with group members]]
 
+### Known issue:
+The app is currently not supported on iOS devices. We are actively working on fixing the issue and will update the repo as soon as it is available.
 
 - [Solution overview](Solution-Overview)
 	- [Data stores](Data-Stores)
