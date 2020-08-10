@@ -1,6 +1,5 @@
+## Prerequisites
 
-
-**Prerequisites**
 To begin, you will need:
  - An Azure subscription where you can create the following kinds of
    resources:
@@ -15,7 +14,7 @@ To begin, you will need:
  -  **NOTE:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) first.
 
          
-# Step 1: Register Azure AD application
+## Step 1: Register Azure AD application
 
 Register an Azure AD application in your tenant's directory.
 1.  Log in to the Azure Portal for your subscription, and go to the "App registrations" blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
@@ -49,7 +48,7 @@ At this point you have 3 unique values:
 
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
-# Step 2: Deploy to your Azure subscription
+## Step 2: Deploy to your Azure subscription
 
 
 1.  Click on the "Deploy to Azure" button below.
@@ -89,7 +88,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 10. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal.It can take more than 10 minutes for the deployment to finish.
 
-If the deployment fails, see this section of the Troubleshooting guide.
+    If the deployment fails, see this section of the Troubleshooting guide.
 
 11.  Once the deployment has finished, you would be directed to a page that has the following fields:
 -   appId - This is the Microsoft Application ID for Contact Group app.
@@ -97,7 +96,7 @@ If the deployment fails, see this section of the Troubleshooting guide.
 
 **IMPORTANT:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) before continuing any further.
 
-# Step 3: Set up authentication
+## Step 3: Set up authentication
 
 
 1. Note that you have the `%appId%` and `%appDomain%` values from the previous step.
@@ -149,7 +148,7 @@ e.g. api://contactgroup.azurefd.net/12345678-87e3-46a0-b28d-a202db2a7e86.
 16. Repeat the previous two steps, but with client ID = `1fec8e78-bce4-4aaf-ab1b-5451cc387264`. After this step you should have **two** client applications (`5e3ce6c0-2b1f-4285-8d4b-75ee78787346` and `1fec8e78-bce4-4aaf-ab1b-5451cc387264`) listed under "Authorized client applications".
 
 
-# Step 4: : Assign Permissions to your app
+## Step 4: : Assign Permissions to your app
 1.  Continuation to Step3 (Above steps).
 
 2.  Select “**API Permissions**” blade from the left hand side.
@@ -176,7 +175,7 @@ e.g. api://contactgroup.azurefd.net/12345678-87e3-46a0-b28d-a202db2a7e86.
 6. Global Administrator can also grant consent using following link:
 https://login.microsoftonline.com/common/adminconsent?client_id=<%appId%>
 
-# Step 5:  Create the Teams app packages
+## Step 5:  Create the Teams app packages
 
 1. Open [Teams admin portal](https://admin.teams.microsoft.com/policies/app-setup) and it will show setup policies.
 
@@ -206,7 +205,7 @@ NOTE: It might take 24 hours for this change to take place organization wide.
    
 	 [[/Images/ZipPackage.png|Zip Package]]
        
-# Step 6: Run the apps in Microsoft Teams
+## Step 6: Run the apps in Microsoft Teams
 
 1. Open Microsoft teams desktop app and click on “Apps” in left navigation.
 
