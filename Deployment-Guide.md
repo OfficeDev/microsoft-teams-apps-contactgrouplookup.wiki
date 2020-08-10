@@ -90,14 +90,9 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
     If the deployment fails, see this section of the Troubleshooting guide.
 
-11.  Once the deployment has finished, you would be directed to a page that has the following fields:
--   appId - This is the Microsoft Application ID for Contact Group app.
--   appDomain - This is the base domain for Contact Group app.
-
 **IMPORTANT:** If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](https://github.com/OfficeDev/microsoft-teams-app-contactgrouplookup/wiki/Custom-domain-option) before continuing any further.
 
 ## Step 3: Set up authentication
-
 
 1. Note that you have the `%appId%` and `%appDomain%` values from the previous step.
 
