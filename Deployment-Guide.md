@@ -71,7 +71,7 @@ We recommend that you copy these values into a text file, using an application l
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
 
    -   The app service name `[Base Resource Name]` must be available. For example, if you select `contactgroup` as the base name, the name `contactgroup` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
-   -   Remember the base resource name (also referred to as appName) that you selected. It will be used later to construct %appDomain% (appName.azurefd.net).
+   -   Remember the base resource name (also referred to as appName) that you selected. It will be used as part of `%appDomain%` (appName.azurefd.net).
 
 6. Fill in the various IDs in the template:
 
