@@ -190,7 +190,7 @@ NOTE: It might take 24 hours for this change to take place organization wide.
 -   `<<termsOfUseUrl>>: Company Terms of Use URL`
 -   `<<Appdomain>>/dls: Replace App domain value.` `e.g."`[`https://contactgroup.azurefd.net/dls`](https://contactgroup.azurefd.net/dls)`".`
 -   `<<Appdomain>>under Valid Domains: Replace App domain value.` `e.g."`[`contactgroup.azurefd.net`](contactgroup.azurefd.net)`".`
--  `<<TenantName>>under validDomains: Replace with Tenant name. e.g:msteamspoc.onmicrosoft.com`
+-  `<<TenantName>>under validDomains: Replace with Tenant name. For help with finding your Tenant name, see instructions [here](https://www.bing.com/search?q=azure+find+tenant+name). E.g:msteamspoc.onmicrosoft.com`
 -  `<<App-Client-ID>>under webApplicationInfo:The application (client) ID which was copied to notepad.`
 -  `<<Appdomain>>under webApplicationInfo: Replace with App domain value.`
 
