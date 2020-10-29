@@ -102,18 +102,18 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 3. Click on the app you previously created in the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
 
-4. Add two entries to "Redirect URIs":
+4. Under "Platform configurations" click on "Add a platform".
 
-    -   **Type**: Web
+5. Select "Web" from the options and now you will see a list of fields to fill in. In the field "Redirect URIs" input the value based on the following:
     -   **Redirect URI**: Enter "%appDomain%/signin-simple-end" and “%appDomain%/signin-oidc”for in Redirect URL field e.g.
  [https://contactgroup.azurefd.net/signin-simple-end](https://contactgroup.azurefd.net/signin-simple-end),
+
+6. Under "Implicit grant", check both “**Access tokens**” and "**ID tokens**". Click the "Configure: button to add the platform to the Authentication.
+
+6. Click the "Add URI" link to add in the second URI in the format:
+ -   **Redirect URI**: Enter “%appDomain%/signin-oidc”for in Redirect URL field
+URL field e.g.
  [https://contactgroup.azurefd.net/signin-oidc](https://contactgroup.azurefd.net/signin-oidc).
-
-5. Under "Implicit grant", check both “**Access tokens**” and "**ID tokens**".
-
-6. Select “No” in Default client type.
-
-7. Under Supported account types, select “Accounts in any organizational directory”.
 
 8. Click "Save" to commit your changes.
 
@@ -122,16 +122,16 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 10. Click on the "Set" link next to "Application ID URI", and change the value to "`api://%appDomain%/%appId%`" 
 e.g. api://contactgroup.azurefd.net/12345678-87e3-46a0-b28d-a202db2a7e86.
 
-11. Click "Save" to commit your changes.
+11. Click "Save and continue" to commit your changes. The view will direct you to "Add a scope"
 
-12. Click on "Add a scope", under "Scopes defined by this API". In the flyout that appears, enter the following values:
+12. In the "Add a scope" flyout that appears, enter the following values:
 
       -   **Scope name:**  access_as_user
       -   **Who can consent?:** Admins and users
-      -   **Admin and user consent display name:**  Provide display name
+      -   **Admin and user consent display name:**  [Provide a display name]
       -   **Admin and user consent description:**  Enter “Allow the application to access on behalf of the signed-in user”.
 
-13. Leave remaining fields as it is and Click on "Add scope" to commit your changes.
+13. Leave remaining fields as it is and click on "Add scope" to commit your changes.
 
 14. Click "Add a client application", under "Authorized client applications". In the flyout that appears, enter the following values:
 
@@ -143,10 +143,10 @@ e.g. api://contactgroup.azurefd.net/12345678-87e3-46a0-b28d-a202db2a7e86.
 16. Repeat the previous two steps, but with client ID = `1fec8e78-bce4-4aaf-ab1b-5451cc387264`. After this step you should have **two** client applications (`5e3ce6c0-2b1f-4285-8d4b-75ee78787346` and `1fec8e78-bce4-4aaf-ab1b-5451cc387264`) listed under "Authorized client applications".
 
 
-## Step 4: : Assign Permissions to your app
+## Step 4: Assign Permissions to your app
 1.  Continuation to Step3 (Above steps).
 
-2.  Select “**API Permissions**” blade from the left hand side.
+2.  Select “**API Permissions**” blade from the left-hand side.
 
 3.  Click on “**Add a permission**” button to add permission to your app.
 
